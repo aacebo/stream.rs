@@ -1,4 +1,13 @@
 [workspace]
-
 resolver = "3"
 members = ["stream"]
+default-members = ["stream"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+readme = "README.md"
+documentation = "https://www.github.com/aacebo/stream"
+homepage = "https://www.github.com/aacebo/stream"
+repository = "https://www.github.com/aacebo/stream"
